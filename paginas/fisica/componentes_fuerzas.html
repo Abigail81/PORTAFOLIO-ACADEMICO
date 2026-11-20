@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>3. Componentes Rectangulares de una Fuerza - Física</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">FÍSICA / COMPONENTES RECTANGULARES DE UNA FUERZA</div>
+        <a href="../fisica.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Física</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>3. Componentes Rectangulares de una Fuerza</h1>
+        <p>Proyección de fuerzas en los ejes cartesianos, funciones trigonométricas, signos por cuadrante y reconstrucción del vector.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Proyección de una Fuerza en los Ejes X y Y</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Descomponer una fuerza en componentes rectangulares consiste en encontrar dos fuerzas perpendiculares entre sí (una en el eje horizontal x y otra en el eje vertical y) cuya suma vectorial equivalga a la fuerza original. Esto facilita enormemente sumar varias fuerzas y plantear ecuaciones de equilibrio o movimiento. <br><br>
+                Fórmulas de componentes cuando el ángulo &theta; se mide desde el semieje positivo +x: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Fx = F &middot; cos(&theta;)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Fy = F &middot; sen(&theta;)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: Fx = componente horizontal en el eje x (N), Fy = componente vertical en el eje y (N), F = magnitud de la fuerza (N), &theta; = ángulo medido desde el eje +x hacia el vector</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Signos Según el Cuadrante y Uso de Ángulos de Referencia</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                El signo de cada componente depende de hacia dónde apunte el vector en el plano cartesiano: hacia la derecha (+x), hacia la izquierda (&minus;x), hacia arriba (+y) o hacia abajo (&minus;y). Si trabajas con un ángulo agudo &phi; medido respecto a otro eje o cuadrante, conviene asignar el signo de acuerdo con la dirección física observada en el diagrama. <br><br>
+                Signos por cuadrante: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Cuadrante I: Fx (+), Fy (+) &nbsp;|&nbsp; Cuadrante II: Fx (&minus;), Fy (+)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Cuadrante III: Fx (&minus;), Fy (&minus;) &nbsp;|&nbsp; Cuadrante IV: Fx (+), Fy (&minus;)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: Fx = componente en x, Fy = componente en y, (+) = sentido positivo en el eje, (&minus;) = sentido negativo en el eje</code> <br><br>
+                Ejemplo (fuerza F = 100 N a &theta; = 37&deg; sobre el eje +x): <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Fx = 100 &middot; cos(37&deg;) &approx; 79.86 N, &nbsp; Fy = 100 &middot; sen(37&deg;) &approx; 60.18 N</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: F = 100 N, &theta; = 37&deg;, Fx &approx; 79.86 N, Fy &approx; 60.18 N, &approx; = aproximadamente igual a</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Reconstrucción de la Fuerza a Partir de sus Componentes</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                El proceso inverso permite recuperar la magnitud y la dirección de una fuerza a partir de sus componentes rectangulares Fx y Fy. Como Fx y Fy son perpendiculares, forman los catetos de un triángulo rectángulo cuya hipotenusa es la magnitud F. <br><br>
+                Magnitud y ángulo del vector fuerza: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">F = &radic;(Fx&sup2; + Fy&sup2;)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&theta; = arctan(|Fy| / |Fx|)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: F = magnitud de la fuerza (N), Fx = componente en x (N), Fy = componente en y (N), &theta; = ángulo de referencia (grados o radianes), |&middot;| = valor absoluto, arctan = tangente inversa</code>
+            </p>
+
+            <a href="../fisica.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Física</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

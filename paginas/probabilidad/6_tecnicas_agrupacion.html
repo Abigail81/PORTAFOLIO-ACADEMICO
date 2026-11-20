@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>6. Técnicas de Agrupación de Datos - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / TÉCNICAS DE AGRUPACIÓN DE DATOS</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>6. Técnicas de Agrupación de Datos</h1>
+        <p>Criterios para formar intervalos de clase, reglas de Sturges y Rice, amplitud uniforme y variable, y límites aparentes y reales.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Determinación del Número de Clases y Amplitud</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Agrupar datos en clases o intervalos consiste en dividir el recorrido total de la muestra en subintervalos mutuamente excluyentes y exhaustivos. Si se eligen muy pocas clases se pierde detalle; si se eligen demasiadas, la tabla se vuelve dispersa. Existen reglas empíricas como Sturges o Rice para estimar una cantidad adecuada de clases. <br><br>
+                Rango, regla de Sturges, regla de Rice y amplitud de clase: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">R = X_max &minus; X_min</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">k_Sturges &approx; 1 + 3.322 &middot; log&#8321;&#8320;(n)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">k_Rice &approx; 2 &middot; n^(1/3)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">A = R / k</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: R = rango o recorrido total, X_max = dato máximo, X_min = dato mínimo, k_Sturges = número estimado de clases según Sturges, k_Rice = número estimado de clases según Rice, log&#8321;&#8320; = logaritmo base 10, n = tamaño de la muestra, A = amplitud o ancho de cada intervalo, &approx; = aproximadamente igual a</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Límites Aparentes, Límites Reales y Marca de Clase</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Los límites aparentes (o indicados) son los extremos visibles escritos en cada intervalo de la tabla. Para eliminar huecos entre intervalos consecutivos al trabajar con variables continuas o realizar cálculos como mediana o gráficos continuos, se obtienen los límites reales (o fronteras de clase) ajustando la mitad de la unidad de precisión entre clases. <br><br>
+                Límites reales y marca de clase: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">L_real_inf = L_ap_inf &minus; (d / 2)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">L_real_sup = L_ap_sup + (d / 2)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x_i = (L_real_inf + L_real_sup) / 2</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: L_real_inf = límite real inferior, L_real_sup = límite real superior, L_ap_inf = límite aparente inferior, L_ap_sup = límite aparente superior, d = unidad de medida o precisión mínima de los datos (ej. 1, 0.1, 0.01), x_i = marca de clase o punto medio del intervalo i</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Agrupación con Amplitud Variable y Tallos y Hojas</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Aunque lo habitual es usar intervalos de igual amplitud, a veces conviene emplear amplitudes variables (por ejemplo, cuando hay colas muy largas o categorías naturales desiguales), cuidando de no confundir altura con área. También existen técnicas exploratorias como el diagrama de tallo y hojas, que agrupa valores conservando los dígitos originales. <br><br>
+                Amplitud específica de un intervalo y regla de ajuste del rango total: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">A_i = L_real_sup,i &minus; L_real_inf,i</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">R_nuevo = k &middot; A_redondeada</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: A_i = amplitud del intervalo i, L_real_sup,i = límite real superior de la clase i, L_real_inf,i = límite real inferior de la clase i, R_nuevo = amplitud total cubierta tras redondear el ancho de clase, k = número de clases, A_redondeada = amplitud de clase redondeada</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

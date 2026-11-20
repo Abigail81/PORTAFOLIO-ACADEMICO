@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>6. Momento de una Fuerza Respecto a un Punto - Física</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">FÍSICA / MOMENTO RESPECTO A UN PUNTO</div>
+        <a href="../fisica.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Física</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>6. Momento de una Fuerza Respecto a un Punto</h1>
+        <p>Definición matemática y física del momento respecto a un punto, brazo de palanca, principio de momentos y cálculo en el plano.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Definición y Brazo de Palanca</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                El momento de una fuerza (M&#8320; o &tau;&#8320;) respecto a un punto O es la medida de la tendencia de dicha fuerza a hacer girar un cuerpo o sistema alrededor de un eje que pasa por ese punto. Su magnitud se obtiene multiplicando la magnitud de la fuerza por su brazo de palanca (d), definido como la distancia perpendicular desde el punto O hasta la línea de acción de la fuerza. <br><br>
+                Expresión escalar en el plano: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">M&#8320; = &plusmn; F &middot; d</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">M&#8320; = &plusmn; F &middot; r &middot; sen(&theta;)</code> <br><br>
+                Signos según el sentido de giro: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Giro antihorario (contrario a las manecillas del reloj) &rarr; + (positivo)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Giro horario (a favor de las manecillas del reloj) &rarr; &minus; (negativo)</code> <br><br>
+                Ejemplo (fuerza F = 30 N con distancia perpendicular d = 0.4 m en sentido horario respecto a O): <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">M&#8320; = &minus; (30 N)(0.4 m) = &minus; 12 N&middot;m</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Cálculo por Componentes y Teorema de Varignon</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Cuando una fuerza está inclinada o sus coordenadas son conocidas respecto al punto O, suele ser más sencillo descomponerla en sus componentes rectangulares (Fx y Fy). El Teorema de Varignon establece que el momento de una fuerza respecto a un punto es igual a la suma de los momentos de sus componentes respecto al mismo punto. <br><br>
+                Fórmula por componentes en el plano (desplazamientos dx y dy desde O hasta el punto de aplicación): <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">M&#8320; = Fy &middot; dx &minus; Fx &middot; dy</code> <br><br>
+                Teorema de Varignon para varias fuerzas o componentes: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">M&#8320; = &Sigma;(F &middot; d) = M&#8321; + M&#8322; + ... + M&#8343;</code> <br><br>
+                Nota importante: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Si la línea de acción de F pasa por el punto O &rarr; d = 0 &rarr; M&#8320; = 0</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Principio de Momentos y Momento Resultante</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Cuando actúan varias fuerzas coplanares sobre un mismo cuerpo, el momento resultante respecto al punto O es la suma algebraica de los momentos individuales de cada fuerza. Si el momento resultante es cero, no existe tendencia neta a la rotación alrededor de ese punto. <br><br>
+                Momento resultante respecto a O: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">(M_R)&#8320; = &Sigma;M&#8320;</code> <br><br>
+                Procedimiento para calcular M&#8320;: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Ubicar el punto de referencia O y el punto de aplicación de cada fuerza</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Determinar la distancia perpendicular d (o descomponer la fuerza en Fx y Fy)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Asignar el signo (+ antihorario / &minus; horario) y sumar algebraicamente</code>
+            </p>
+
+            <a href="../fisica.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Física</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

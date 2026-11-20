@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+ <!-- Define el estándar HTML5 -->
+<html lang="es">
+ <!-- Configura idioma en español -->
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>2. Integrales Indefinidas y Definitivas - Cálculo Integral</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">CÁLCULO / TEMA 2</div>
+        <a href="../calculo.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Cálculo</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>2. Integrales Indefinidas y Definitivas</h1>
+        <p>Concepto de antiderivada, Teorema Fundamental del Cálculo y aplicaciones geométricas.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Integral Indefinida y Antiderivada</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                La integral indefinida representa el conjunto de todas las antiderivadas de una función. Si F'(x) = f(x), entonces 
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; f(x) dx = F(x) + C</code>, donde C es la constante de integración que contempla la familia de funciones posibles. <br><br>
+                Procedimiento: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Hallar F tal que F'(x) = f(x)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Escribir &int; f(x) dx = F(x) + C</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Verificar derivando: d/dx [F(x) + C] = f(x)</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Teorema Fundamental del Cálculo</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Conecta los dos conceptos centrales del cálculo: la derivación y la integración. Establece que si una función f es continua en el intervalo [a, b], la integral definida se calcula evaluando su antiderivada F en los límites superior e inferior: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int;&#8336;&#7495; f(x) dx = F(b) &minus; F(a)</code> <br><br>
+                Procedimiento: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Verificar que f es continua en [a, b]</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Hallar una antiderivada F de f</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Evaluar y restar: F(b) &minus; F(a)</code> <br><br>
+                En forma diferencial: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d/dx &int;&#8336;&#739; f(t) dt = f(x)</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Aplicaciones del Cálculo Integral</h2>
+            <ul class="lista-temas" style="margin-bottom: 30px;">
+                <li>
+                    <strong>Cálculo de Áreas:</strong> Determinación de la superficie comprendida entre una curva y el eje horizontal en un intervalo dado. <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Encontrar intersecciones: f(x) = g(x) &rarr; límites a y b</code> <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Identificar la función superior f(x) y la inferior g(x)</code> <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Aplicar A = &int;&#8336;&#7495; [f(x) &minus; g(x)] dx</code> <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">A = &int;&#8336;&#7495; f(x) dx   (si g(x) = 0)</code> <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">A = &int;&#8336;&#7495; |f(x) &minus; g(x)| dx   (valor absoluto)</code>
+                </li>
+                <li>
+                    <strong>Volúmenes de Sólidos de Revolución:</strong> Generación de volúmenes mediante el giro de regiones planas alrededor de ejes coordenados (método de discos y capas). <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Delimitar la región y el eje de giro</code> <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Elegir el método según el eje y la forma de la región</code> <br>
+                    <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Plantear y evaluar la integral de volumen</code> <br><br>
+                    Discos: <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">V = &pi;&int;&#8336;&#7495; [f(x)]&sup2; dx</code> <br>
+                    Arandelas: <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">V = &pi;&int;&#8336;&#7495; ([f(x)]&sup2; &minus; [g(x)]&sup2;) dx</code> <br>
+                    Capas: <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">V = 2&pi;&int;&#8336;&#7495; x&middot;f(x) dx</code>
+                </li>
+            </ul>
+
+            <a href="../calculo.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Cálculo</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

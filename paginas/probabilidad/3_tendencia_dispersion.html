@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>3. Medidas de Tendencia Central y Dispersión - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / TENDENCIA CENTRAL Y DISPERSIÓN</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>3. Medidas de Tendencia Central y Dispersión</h1>
+        <p>Media, mediana y moda como centros de distribución, y rango, varianza, desviación estándar y coeficiente de variación como medidas de dispersión.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Medidas de Tendencia Central: Media, Mediana y Moda</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Las medidas de tendencia central localizan el centro o valor representativo de un conjunto de datos. La media aritmética es el promedio de todos los valores (sensible a valores extremos); la mediana es el valor central una vez ordenados los datos de menor a mayor (robusta ante valores atípicos); y la moda es el valor o categoría que ocurre con mayor frecuencia. <br><br>
+                Media aritmética muestral y posición de la mediana para n datos ordenados: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x&#772; = (&Sigma;x_i) / n</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Posición_mediana = (n + 1) / 2</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: x&#772; = media muestral, x_i = i-ésimo dato observado, &Sigma; = sumatoria, n = número total de datos</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Medidas de Dispersión: Rango, Varianza y Desviación Estándar</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Dos conjuntos de datos pueden tener la misma media pero comportamientos muy distintos: uno muy concentrado alrededor del centro y otro muy extendido. Las medidas de dispersión cuantifican esa variabilidad. La varianza mide el promedio de las desviaciones cuadráticas respecto a la media, y la desviación estándar es su raíz cuadrada positiva, expresada en las mismas unidades que los datos originales. <br><br>
+                Varianza y desviación estándar muestrales: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">s&sup2; = &Sigma;(x_i &minus; x&#772;)&sup2; / (n &minus; 1)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">s = &radic;s&sup2;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: s&sup2; = varianza muestral, s = desviación estándar muestral, x_i = i-ésimo dato, x&#772; = media muestral, n = tamaño de la muestra, (n &minus; 1) = grados de libertad muestrales</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Coeficiente de Variación y Comparación Relativa</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Cuando se desea comparar la dispersión de dos conjuntos que tienen distintas unidades de medida o medias muy diferentes, se utiliza el coeficiente de variación (CV). Expresa la desviación estándar como un porcentaje de la media, permitiendo evaluar la dispersión relativa de forma adimensional. <br><br>
+                Fórmula del coeficiente de variación: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">CV = (s / x&#772;) &middot; 100%</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: CV = coeficiente de variación (%), s = desviación estándar muestral, x&#772; = media muestral (x&#772; &ne; 0), &ne; = distinto de</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

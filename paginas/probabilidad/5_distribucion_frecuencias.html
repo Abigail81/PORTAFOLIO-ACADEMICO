@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>5. Distribución de Frecuencia - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / DISTRIBUCIÓN DE FRECUENCIA</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>5. Distribución de Frecuencia</h1>
+        <p>Construcción de tablas de frecuencia, frecuencias absolutas, relativas y acumuladas, y reglas para definir clases e intervalos.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Frecuencia Absoluta, Relativa y Porcentual</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Una distribución de frecuencia es una tabla que organiza los datos en categorías o intervalos junto con el número de veces que ocurre cada uno. Permite identificar patrones, concentraciones y valores extremos de forma rápida. <br><br>
+                Frecuencia relativa, frecuencia porcentual y suma de frecuencias relativas: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">h_i = f_i / n</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">p_i = h_i &middot; 100%</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&Sigma;h_i = 1</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: h_i = frecuencia relativa de la clase o categoría i, f_i = frecuencia absoluta de la clase o categoría i, n = número total de observaciones (&Sigma;f_i), p_i = frecuencia porcentual (%), &Sigma; = sumatoria sobre todas las clases</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Frecuencias Acumuladas</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Las frecuencias acumuladas suman progresivamente las frecuencias desde la primera clase hasta la clase i. Sirven para responder preguntas del tipo "¿cuántos o qué porcentaje de datos son menores o iguales a cierto valor?". <br><br>
+                Frecuencia absoluta acumulada y frecuencia relativa acumulada: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">F_i = f&#8321; + f&#8322; + ... + f_i = &Sigma;f_j &nbsp; (desde j = 1 hasta i)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">H_i = F_i / n = &Sigma;h_j &nbsp; (desde j = 1 hasta i)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: F_i = frecuencia absoluta acumulada hasta la clase i, f_j = frecuencia absoluta de cada clase j, H_i = frecuencia relativa acumulada hasta la clase i, h_j = frecuencia relativa de cada clase j, n = tamaño total de la muestra</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Diseño de Intervalos y Densidad de Frecuencia</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Cuando se trabajan datos continuos o numerosos en intervalos, es necesario definir la amplitud de cada clase y, si los intervalos tienen distinta anchura, calcular la densidad de frecuencia para construir correctamente un histograma. <br><br>
+                Amplitud de intervalo y densidad de frecuencia: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">A_i = L_sup,i &minus; L_inf,i</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d_i = f_i / A_i</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: A_i = amplitud del intervalo i, L_sup,i = límite superior real del intervalo i, L_inf,i = límite inferior real del intervalo i, d_i = densidad de frecuencia del intervalo i, f_i = frecuencia absoluta del intervalo i</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

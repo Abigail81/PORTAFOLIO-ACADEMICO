@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>7. Técnicas de Muestreo - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / TÉCNICAS DE MUESTREO</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>7. Técnicas de Muestreo</h1>
+        <p>Muestreo probabilístico y no probabilístico, muestreo aleatorio simple, sistemático, estratificado y por conglomerados, y determinación del tamaño de muestra.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Muestreo Probabilístico y No Probabilístico</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                El muestreo consiste en seleccionar un subconjunto (muestra) de una población para inferir propiedades del conjunto completo. En el muestreo probabilístico, cada elemento tiene una probabilidad conocida y distinta de cero de ser elegido, lo que permite medir el error muestral. En el muestreo no probabilístico (como conveniencia, juicio o cuotas), la selección depende del criterio del investigador y no permite calcular márgenes de error estadísticos con rigor. <br><br>
+                Probabilidad de selección en muestreo aleatorio simple y constante de muestreo sistemático: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P(seleccion) = n / N</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">k = N / n</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: P(seleccion) = probabilidad de inclusión de cada elemento en un muestreo aleatorio simple sin reposición, n = tamaño de la muestra, N = tamaño total de la población, k = intervalo o salto sistemático de selección</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Muestreo Estratificado y por Conglomerados</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                En el muestreo estratificado, la población se divide en subgrupos homogéneos internamente llamados estratos (por ejemplo, semestres o carreras) y se extrae una muestra de cada uno; con asignación proporcional, cada estrato aporta una muestra proporcional a su peso poblacional. En el muestreo por conglomerados, la población se divide en grupos ya formados y heterogéneos internamente (conglomerados, como salones o zonas geográficas), seleccionando algunos conglomerados al azar. <br><br>
+                Tamaño de muestra en el estrato h bajo asignación proporcional: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">n_h = n &middot; (N_h / N)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&Sigma;n_h = n</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: n_h = tamaño de muestra asignado al estrato h, n = tamaño total de la muestra, N_h = tamaño poblacional del estrato h, N = tamaño total de la población, &Sigma; = sumatoria sobre todos los estratos</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Cálculo del Tamaño de Muestra</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Para estimar una proporción poblacional con un nivel de confianza y un margen de error tolerado, se calcula primero el tamaño de muestra para población grande o infinita y, si se conoce el tamaño poblacional N, se aplica el factor de corrección para población finita. <br><br>
+                Tamaño de muestra para proporción (población infinita y población finita): <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">n&#8320; = (Z&sup2; &middot; p &middot; q) / E&sup2;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">n = (N &middot; Z&sup2; &middot; p &middot; q) / [ E&sup2; &middot; (N &minus; 1) + Z&sup2; &middot; p &middot; q ]</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: n&#8320; = tamaño de muestra inicial (población grande), n = tamaño de muestra ajustado para población finita, N = tamaño de la población, Z = valor crítico de la distribución normal estándar según el nivel de confianza, p = proporción esperada (o 0.5 como máxima variabilidad), q = 1 &minus; p (complemento de la proporción), E = error máximo tolerable</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

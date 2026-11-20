@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>4. Parámetros para Datos Agrupados - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / PARÁMETROS PARA DATOS AGRUPADOS</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>4. Parámetros para Datos Agrupados</h1>
+        <p>Cálculo de media aritmética, mediana, moda, varianza y desviación estándar cuando los datos se organizan en intervalos de clase.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Media Aritmética para Datos Agrupados</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Cuando los datos están agrupados en intervalos de clase, no se conocen los valores individuales exactos, por lo que se asume que todos los datos de un intervalo se concentran en su marca de clase (x_i). La media se calcula ponderando cada marca de clase por su frecuencia absoluta (f_i). <br><br>
+                Media muestral y media poblacional en datos agrupados: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x&#772; = &Sigma;(f_i &middot; x_i) / n</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&mu; = &Sigma;(f_i &middot; x_i) / N</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: x&#772; = media muestral, &mu; = media poblacional, f_i = frecuencia absoluta de la clase i, x_i = marca de clase o punto medio del intervalo i, n = total de observaciones muestrales (&Sigma;f_i), N = total de observaciones poblacionales, &Sigma; = sumatoria sobre todas las clases</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Mediana y Moda para Datos Agrupados</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Para estimar la mediana en datos agrupados, primero se ubica la clase mediana (el primer intervalo cuya frecuencia acumulada F_i alcanza o supera n/2) y se interpola linealmente dentro de ese intervalo. Para la moda, se ubica la clase modal (la de mayor frecuencia absoluta) y se ajusta según las diferencias con las clases vecinas. <br><br>
+                Fórmulas de mediana (Me) y moda (Mo) por interpolación: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Me = L_i + [ ((n / 2) &minus; F_(i&minus;1)) / f_i ] &middot; A</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Mo = L_i + [ &Delta;&#8321; / (&Delta;&#8321; + &Delta;&#8322;) ] &middot; A</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: Me = mediana estimada, Mo = moda estimada, L_i = límite real inferior de la clase mediana o modal, n = total de datos, F_(i&minus;1) = frecuencia acumulada anterior a la clase mediana, f_i = frecuencia absoluta de la clase mediana, A = amplitud del intervalo de clase, &Delta;&#8321; = f_modal &minus; f_anterior, &Delta;&#8322; = f_modal &minus; f_siguiente</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Varianza y Desviación Estándar para Datos Agrupados</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                La dispersión en datos agrupados mide qué tanto se alejan las marcas de clase respecto a la media, ponderando cada desviación al cuadrado por la frecuencia absoluta del intervalo correspondiente. <br><br>
+                Varianza y desviación estándar muestrales y poblacionales: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">s&sup2; = &Sigma;[ f_i &middot; (x_i &minus; x&#772;)&sup2; ] / (n &minus; 1), &nbsp; s = &radic;s&sup2;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&sigma;&sup2; = &Sigma;[ f_i &middot; (x_i &minus; &mu;)&sup2; ] / N, &nbsp; &sigma; = &radic;&sigma;&sup2;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: s&sup2; = varianza muestral, s = desviación estándar muestral, &sigma;&sup2; = varianza poblacional, &sigma; = desviación estándar poblacional, f_i = frecuencia absoluta de la clase i, x_i = marca de clase i, x&#772; = media muestral, &mu; = media poblacional, n = tamaño muestral, N = tamaño poblacional</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

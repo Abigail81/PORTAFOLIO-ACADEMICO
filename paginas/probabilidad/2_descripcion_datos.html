@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>2. Descripción de Datos: Agrupados, No Agrupados y Frecuencia - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / DESCRIPCIÓN DE DATOS Y FRECUENCIA</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>2. Descripción de Datos: Agrupados, No Agrupados y Frecuencia</h1>
+        <p>Tratamiento de datos no agrupados y agrupados en intervalos, cálculo de rango, clases y amplitud, y tablas de frecuencias absolutas y acumuladas.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Datos No Agrupados y Construcción de Intervalos para Datos Agrupados</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Los datos no agrupados son observaciones individuales tal como se recolectan, sin organizar en intervalos de clase; resultan prácticos cuando la muestra es pequeña o hay pocos valores distintos. Cuando el conjunto de datos es amplio o continuo, conviene agruparlos en clases o intervalos para resumir su distribución sin perder la visión general. <br><br>
+                Rango, número de clases (regla de Sturges) y amplitud de intervalo: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">R = X_max &minus; X_min</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">k &approx; 1 + 3.322 &middot; log&#8321;&#8320;(n)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">A = R / k</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: R = rango o recorrido de los datos, X_max = valor máximo observado, X_min = valor mínimo observado, k = número aproximado de clases o intervalos, log&#8321;&#8320; = logaritmo base 10, n = tamaño de la muestra, A = amplitud o ancho de cada clase, &approx; = aproximadamente igual a</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Marca de Clase y Distribuciones de Frecuencia</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                En datos agrupados, la marca de clase es el punto medio de cada intervalo y representa a todos los valores que caen dentro de él. En una tabla de frecuencias, además de la frecuencia absoluta (f_i) y relativa (h_i), se emplean las frecuencias acumuladas para saber cuántas observaciones se encuentran hasta cierto límite. <br><br>
+                Marca de clase y frecuencia absoluta acumulada: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x_i = (L_inf + L_sup) / 2</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">F_i = &Sigma;f_j &nbsp; (desde j = 1 hasta i)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: x_i = marca de clase del i-ésimo intervalo, L_inf = límite inferior de la clase, L_sup = límite superior de la clase, F_i = frecuencia absoluta acumulada hasta la clase i, f_j = frecuencia absoluta de la clase j, &Sigma; = sumatoria</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Media Aritmética en Datos No Agrupados y Agrupados</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                El cálculo de la media cambia ligeramente según la organización de los datos: en datos no agrupados se promedian los valores directos, mientras que en datos agrupados se pondera cada marca de clase (x_i) por su respectiva frecuencia absoluta (f_i). <br><br>
+                Media para datos no agrupados y para datos agrupados: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x&#772; = (&Sigma;x_i) / n</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x&#772; = (&Sigma;(f_i &middot; x_i)) / n</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: x&#772; = media muestral, x_i = dato observado (no agrupados) o marca de clase i (agrupados), f_i = frecuencia absoluta de la clase i, n = número total de datos (&Sigma;f_i), &Sigma; = sumatoria</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

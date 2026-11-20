@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>5. Cuerpos Rígidos - Física</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">FÍSICA / CUERPOS RÍGIDOS</div>
+        <a href="../fisica.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Física</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>5. Cuerpos Rígidos</h1>
+        <p>Definición de cuerpo rígido, centro de masa, movimiento de traslación y rotación, momento de torsión y equilibrio rotacional.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Concepto de Cuerpo Rígido y Centro de Masa</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Un cuerpo rígido es un sistema idealizado de partículas cuya distancia relativa entre cualquier par de puntos permanece constante sin importar las fuerzas o torques que actúen sobre él; es decir, no sufre deformaciones. El centro de masa (CM) es el punto geométrico donde se comporta como si estuviera concentrada toda la masa del cuerpo para el análisis del movimiento traslacional. <br><br>
+                Coordenadas del centro de masa para un sistema discreto de masas m&#8321;, m&#8322;, ..., m&#8343;: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x_cm = &Sigma;(m&#7522; &middot; x&#7522;) / &Sigma;m&#7522;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">y_cm = &Sigma;(m&#7522; &middot; y&#7522;) / &Sigma;m&#7522;</code> <br><br>
+                Ejemplo (dos masas en el eje x: m&#8321; = 2 kg en x&#8321; = 1 m y m&#8322; = 4 kg en x&#8322; = 4 m): <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x_cm = [(2 &middot; 1) + (4 &middot; 4)] / (2 + 4) = (2 + 16) / 6 = 18 / 6 = 3 m</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Traslación, Rotación y Momento de Torsión (Torque)</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                A diferencia de una partícula puntual, un cuerpo rígido puede trasladarse (todos sus puntos recorren trayectorias paralelas) y rotar alrededor de un eje. La capacidad de una fuerza para producir rotación alrededor de un punto o eje se denomina momento de torsión o torque (&tau;), y depende tanto de la magnitud de la fuerza como de su brazo de palanca (distancia perpendicular desde el eje de giro hasta la línea de acción de la fuerza). <br><br>
+                Magnitud del momento de torsión: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&tau; = r &middot; F &middot; sen(&theta;) = F &middot; d&perp;</code> <br><br>
+                Convención de signos (regla de la mano derecha): <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Rotación antihoraria (contraria a las manecillas del reloj) &rarr; &tau; &gt; 0 (positivo)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Rotación horaria (a favor de las manecillas del reloj) &rarr; &tau; &lt; 0 (negativo)</code> <br><br>
+                Ejemplo (fuerza perpendicular &theta; = 90&deg;, F = 20 N a r = 0.5 m en sentido antihorario): <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&tau; = 0.5 &middot; 20 &middot; sen(90&deg;) = 10 N&middot;m</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Segunda Condición de Equilibrio (Equilibrio Rotacional)</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Para que un cuerpo rígido se encuentre en equilibrio mecánico completo (sin trasladarse ni girar), debe cumplir simultáneamente con la primera condición de equilibrio (suma de fuerzas igual a cero) y con la segunda condición de equilibrio: la suma algebraica de todos los momentos de torsión respecto a cualquier eje o punto elegido debe ser igual a cero. <br><br>
+                Condiciones completas de equilibrio del cuerpo rígido: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&Sigma;Fx = 0</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&Sigma;Fy = 0</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&Sigma;&tau; = 0</code> <br><br>
+                Procedimiento práctico: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Dibujar el diagrama de cuerpo rígido indicando todas las fuerzas y sus puntos de aplicación</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Elegir un punto de giro conveniente (de preferencia donde actúen fuerzas desconocidas para anular su torque)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Plantear &Sigma;&tau; = 0 junto con &Sigma;Fx = 0 y &Sigma;Fy = 0 para resolver las incógnitas</code>
+            </p>
+
+            <a href="../fisica.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Física</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

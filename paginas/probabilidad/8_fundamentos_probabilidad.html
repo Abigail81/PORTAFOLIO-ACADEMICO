@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>8. Fundamentos de la Teoría de Probabilidad - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / FUNDAMENTOS DE PROBABILIDAD</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>8. Fundamentos de la Teoría de Probabilidad</h1>
+        <p>Experimento aleatorio, espacio muestral y eventos, probabilidad clásica, empírica y subjetiva, axiomas de probabilidad y regla del complemento.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Experimento Aleatorio, Espacio Muestral y Eventos</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Un experimento aleatorio es un proceso cuyo resultado no puede predecirse con certeza antes de realizarlo, aunque sí se conocen todos los resultados posibles. El conjunto de todos los resultados posibles se llama espacio muestral (&Omega; o S), y cualquier subconjunto de este espacio es un evento o suceso (A, B). <br><br>
+                Probabilidad clásica (equiprobable) y probabilidad empírica o frecuencial: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P(A) = n(A) / n(&Omega;)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P_emp(A) = f_A / N_rep</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: P(A) = probabilidad clásica del evento A, n(A) = número de resultados favorables al evento A, n(&Omega;) = número total de resultados posibles en el espacio muestral, P_emp(A) = probabilidad empírica del evento A, f_A = número de veces que ocurrió el evento A, N_rep = número total de repeticiones del experimento</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Axiomas de Kolmogorov y Regla del Complemento</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                La teoría matemática de probabilidad se sustenta en los axiomas de Kolmogorov: toda probabilidad es mayor o igual que cero, la probabilidad del espacio muestral completo es 1, y para eventos mutuamente excluyentes (disjuntos), la probabilidad de su unión es la suma de sus probabilidades. El complemento de un evento A (denotado A&#7587; o A') reúne todos los resultados de &Omega; que no pertenecen a A. <br><br>
+                Axiomas fundamentales y regla del complemento: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">0 &le; P(A) &le; 1, &nbsp; P(&Omega;) = 1</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P(A&#7587;) = 1 &minus; P(A)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: P(A) = probabilidad del evento A, &Omega; = espacio muestral, A&#7587; = evento complemento de A (no ocurre A), &le; = menor o igual que</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Regla de la Adición y Eventos Mutuamente Excluyentes</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Para calcular la probabilidad de que ocurra el evento A, el evento B o ambos (unión A &cup; B), se aplica la regla general de la adición restando la intersección (A &cap; B) para no contar dos veces los resultados compartidos. Si A y B no pueden ocurrir simultáneamente (A &cap; B = &empty;), son mutuamente excluyentes y P(A &cap; B) = 0. <br><br>
+                Regla general de la adición y caso mutuamente excluyente: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P(A &cup; B) = P(A) + P(B) &minus; P(A &cap; B)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P(A &cup; B) = P(A) + P(B) &nbsp; (si A &cap; B = &empty;)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: P(A &cup; B) = probabilidad de que ocurra A o B (o ambos), P(A) = probabilidad de A, P(B) = probabilidad de B, P(A &cap; B) = probabilidad conjunta de que ocurran A y B a la vez, &empty; = conjunto vacío</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

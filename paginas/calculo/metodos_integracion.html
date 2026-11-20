@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>1. Métodos de Integración - Cálculo Integral</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">CÁLCULO / TEMA 1</div>
+        <a href="../calculo.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Cálculo</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>1. Métodos de Integración</h1>
+        <p>Técnicas analíticas para la resolución de integrales complejas en ingeniería.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Integración Directa</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+            Es un método de cálculo integral que permite resolver integrales mediante la aplicación directa de fórmulas básicas y propiedades de integración, sin necesidad de utilizar métodos más avanzados. <br><br>
+            Procedimiento: <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Identificar la forma básica del integrando (potencia, exponencial o trigonométrica)</code> <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Aplicar la fórmula de integración correspondiente</code> <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Simplificar el resultado</code> <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">4. Añadir la constante de integración C</code> <br><br>
+            Fórmulas de aplicación directa: <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; x&#8319; dx = x&#8319;&#8310;&sup1;/(n+1) + C   (n &ne; &minus;1)</code> <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; (1/x) dx = ln|x| + C</code> <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; e&#739; dx = e&#739; + C</code> <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; sin x dx = &minus;cos x + C   ;   &int; cos x dx = sin x + C</code> <br>
+            Propiedades: <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; k&middot;f(x) dx = k&int; f(x) dx</code> <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; [f(x) &plusmn; g(x)] dx = &int; f(x) dx &plusmn; &int; g(x) dx</code> <br><br>
+            Verificación: <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d/dx [F(x) + C] = f(x)</code> <br><br>
+            Ejemplo resuelto: <br>
+            <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; (3x&sup2; + 2/x) dx = 3&middot;x&sup3;/3 + 2&middot;ln|x| + C = x&sup3; + 2&middot;ln|x| + C</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Sustitución Trigonométrica</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Técnica empleada para simplificar integrandos que contienen radicales de la forma √(a² − u²), √(a² + u²) o √(u² − a²), transformando funciones algebraicas complejas en identidades trigonométricas directas. <br><br>
+                Procedimiento: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Identificar el radical del integrando</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Elegir la sustitución y calcular du</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Reemplazar y simplificar con identidades trigonométricas</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">4. Integrar en la variable &theta;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">5. Regresar a la variable original con el triángulo de referencia</code> <br><br>
+                Sustituciones recomendadas: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&radic;(a&sup2; &minus; u&sup2;) &rArr; u = a&middot;sin &theta;, du = a&middot;cos &theta; d&theta;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&radic;(a&sup2; + u&sup2;) &rArr; u = a&middot;tan &theta;, du = a&middot;sec&sup2;&theta; d&theta;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&radic;(u&sup2; &minus; a&sup2;) &rArr; u = a&middot;sec &theta;, du = a&middot;sec &theta;&middot;tan &theta; d&theta;</code> <br><br>
+                Identidades trigonométricas utilizadas: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1 &minus; sin&sup2;&theta; = cos&sup2;&theta;   ;   1 + tan&sup2;&theta; = sec&sup2;&theta;   ;   sec&sup2;&theta; &minus; 1 = tan&sup2;&theta;</code> <br><br>
+                Ejemplo resuelto: ∫ dx/√(a² − x²) <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">x = a&middot;sin &theta;, dx = a&middot;cos &theta; d&theta;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&radic;(a&sup2; &minus; x&sup2;) = &radic;(a&sup2; &minus; a&sup2;sin&sup2;&theta;) = a&middot;cos &theta;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; dx/&radic;(a&sup2; &minus; x&sup2;) = &int; (a&middot;cos &theta; d&theta;)/(a&middot;cos &theta;) = &int; d&theta;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">= &theta; + C = arcsin(x/a) + C</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Integración por Partes</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+             Se basa en la regla de derivación del producto y se utiliza principalmente para integrar productos de funciones algebraicas con exponenciales, logarítmicas o trigonométricas. <br><br>
+             Origen de la fórmula: <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">(u&middot;v)' = u'&middot;v + u&middot;v'</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; (u&middot;v)' dx = &int; v du + &int; u dv</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">u&middot;v = &int; v du + &int; u dv</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; u dv = u&middot;v &minus; &int; v du</code> <br><br>
+             Procedimiento: <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Elegir u y dv dentro del integrando</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Calcular du = u' dx  y  v = &int; dv</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Aplicar &int; u dv = u&middot;v &minus; &int; v du</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">4. Integrar el término nuevo y simplificar</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">5. Añadir la constante C</code> <br><br>
+             Criterio para elegir u (ILATE): <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">I (inversas trig.) &gt; L (logarítmicas) &gt; A (algebraicas) &gt; T (trigonométricas) &gt; E (exponenciales)</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">u = la función que aparece primero en la prioridad ILATE</code> <br><br>
+             Ejemplo 1: ∫ x eˣ dx <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">u = x, dv = e&#739; dx  &rarr;  du = dx, v = e&#739;</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; x e&#739; dx = x&middot;e&#739; &minus; &int; e&#739; dx = x&middot;e&#739; &minus; e&#739; + C</code> <br><br>
+             Ejemplo 2: ∫ ln x dx <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">u = ln x, dv = dx  &rarr;  du = (1/x) dx, v = x</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; ln x dx = x&middot;ln x &minus; &int; x&middot;(1/x) dx = x&middot;ln x &minus; &int; 1 dx = x&middot;ln x &minus; x + C</code> <br><br>
+             Caso especial: cuando la integral reaparece, se despeja <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">I = &int; e&#739;&middot;sin x dx</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">u = sin x, dv = e&#739; dx  &rarr;  I = e&#739;&middot;sin x &minus; &int; e&#739;&middot;cos x dx</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">J = &int; e&#739;&middot;cos x dx  &rarr;  J = e&#739;&middot;cos x + &int; e&#739;&middot;sin x dx = e&#739;&middot;cos x + I</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">I = e&#739;&middot;sin x &minus; (e&#739;&middot;cos x + I)  &rarr;  2I = e&#739;(sin x &minus; cos x)</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">I = e&#739;(sin x &minus; cos x)/2 + C</code> <br><br>
+             Integración por partes con límites: <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int;&#8336;&#7495; u dv = [u&middot;v]&#8336;&#7495; &minus; &int;&#8336;&#7495; v du</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int;&#8320;&sup1; x e&#739; dx = [x e&#739;]&#8320;&sup1; &minus; &int;&#8320;&sup1; e&#739; dx = e &minus; (e &minus; 1) = 1</code> <br><br>
+             Recomendación al elegir u y dv: <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">dv debe ser fácil de integrar y u debe simplificarse al derivarla</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">si u crece en complejidad, se eligió mal y conviene intercambiar los papeles</code> <br><br>
+             Ejemplo 3: ∫ x·cos x dx <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">u = x, dv = cos x dx  &rarr;  du = dx, v = sin x</code> <br>
+             <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; x&middot;cos x dx = x&middot;sin x &minus; &int; sin x dx = x&middot;sin x + cos x + C</code>
+            </p>
+
+            <a href="../calculo.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Cálculo</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

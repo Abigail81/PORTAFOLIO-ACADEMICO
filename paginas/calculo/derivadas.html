@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+ 
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>3. Derivadas - Cálculo Integral</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">CÁLCULO / TEMA 3</div>
+        <a href="../calculo.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Cálculo</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>3. Derivadas: Repaso y Aplicaciones</h1>
+        <p>Tasa de cambio instantánea, optimización y vínculo fundamental con la integración.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Concepto y Reglas Básicas de Derivación</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                La derivada representa la pendiente de la recta tangente a una curva en un punto dado, interpretándose físicamente como una tasa de cambio instantánea. Las reglas elementales incluyen la derivada de una potencia, la regla del producto, del cociente y la regla de la cadena para funciones compuestas. <br><br>
+                Definición por límite: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">f'(x) = lim&#8341;&rarr;&#8320; [f(x+h) &minus; f(x)]/h</code> <br><br>
+                Reglas de derivación: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d/dx [x&#8319;] = n&middot;x&#8319;&#8311;&sup1;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">(f&middot;g)' = f'g + f&middot;g'</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">(f/g)' = (f'g &minus; f&middot;g')/g&sup2;</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d/dx f(g(x)) = f'(g(x))&middot;g'(x)</code> <br><br>
+                Procedimiento de la regla de la cadena: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Identificar la función externa f y la interna g</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Derivar la externa evaluada en g: f'(g(x))</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Multiplicar por la derivada de la interna: g'(x)</code> <br><br>
+                Ejemplo: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d/dx (x&sup2;+1)&#8309; = 5(x&sup2;+1)&#8308;&middot;2x = 10x(x&sup2;+1)&#8308;</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Máximos, Mínimos y Optimización</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Mediante el criterio de la primera y segunda derivada es posible determinar los puntos críticos (donde la pendiente es cero), permitiendo resolver problemas de optimización orientados a maximizar rendimientos o minimizar costos en ingeniería y sistemas. <br><br>
+                Punto crítico: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">f'(c) = 0</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">f''(c) &gt; 0 &rArr; mínimo local</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">f''(c) &lt; 0 &rArr; máximo local</code> <br><br>
+                Procedimiento de optimización: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">1. Calcular f'(x) y resolver f'(x) = 0 &rarr; puntos críticos</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">2. Clasificar cada punto con f''(c)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">3. Evaluar f(c) en los críticos y en los extremos del intervalo</code> <br><br>
+                Ejemplo: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">f(x) = x&sup2; &minus; 4x &rarr; f'(x) = 2x &minus; 4 = 0 &rarr; x = 2</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">f''(2) = 2 &gt; 0 &rArr; mínimo en x = 2</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Relación entre Derivada e Integral</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Matemáticamente, la integración es la operación inversa de la derivación. Mientras la derivada descompone una función para analizar sus cambios locales, la integral acumula dichos cambios para reconstruir el comportamiento global del sistema. <br><br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d/dx &int;&#8336;&#739; f(t) dt = f(x)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">&int; f'(x) dx = f(x) + C</code> <br><br>
+                Verificación: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">d/dx &int;&#8320;&#739; t&sup2; dt = d/dx [x&sup3;/3] = x&sup2;</code>
+            </p>
+
+            <a href="../calculo.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Cálculo</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>

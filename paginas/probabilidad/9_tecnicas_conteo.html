@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <!-- Inicio de cabecera -->
+    <meta charset="UTF-8"> <!-- Codificación UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividad -->
+    <title>9. Técnicas de Conteo - Probabilidad y Estadística</title> <!-- Título -->
+    <link rel="stylesheet" href="../../css/estilos.css"> <!-- Estilos globales -->
+</head> <!-- Fin de cabecera -->
+<body>
+    <!-- Inicio del cuerpo -->
+
+    <div class="barra-superior">
+        <div class="logo">PROBABILIDAD / TÉCNICAS DE CONTEO</div>
+        <a href="../probabilidad.html" style="color: #c5a059; text-decoration: none; font-weight: 600;">← Volver al Menú de Probabilidad</a>
+    </div>
+
+    <header class="hero" style="padding: 40px 20px;">
+        <h1>9. Técnicas de Conteo</h1>
+        <p>Principios multiplicativo y aditivo, factoriales, permutaciones (con y sin repetición) y combinaciones para calcular espacios muestrales y eventos.</p>
+    </header>
+
+    <main class="contenedor-detalle">
+        <div class="caja-informacion">
+
+            <h2>1. Principios Multiplicativo, Aditivo y Factorial</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                Cuando el espacio muestral es grande, enumerar todos los resultados uno por uno resulta impráctico. El principio multiplicativo aplica cuando un proceso se realiza en pasos independientes o sucesivos y se multiplican las opciones de cada paso; el principio aditivo se usa cuando las opciones son alternativas excluyentes que no ocurren a la vez. El factorial (n!) representa el producto de todos los enteros positivos desde 1 hasta n, con 0! = 1 por convención. <br><br>
+                Principios fundamentales de conteo y definición de factorial: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Total_pasos = n&#8321; &middot; n&#8322; &middot; ... &middot; n_k</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Total_alternativas = m&#8321; + m&#8322; + ... + m_k</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">n! = n &middot; (n &minus; 1) &middot; (n &minus; 2) &middot; ... &middot; 1 &nbsp; (con 0! = 1)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: n&#8321;, n&#8322;, ..., n_k = número de opciones en cada paso sucesivo, m&#8321;, m&#8322;, ..., m_k = número de opciones en cada alternativa excluyente, n! = factorial de un entero no negativo n</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">2. Permutaciones (con y sin Repetición)</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                En una permutación, el orden de selección sí importa (por ejemplo, asignar puestos o contraseñas). Se distinguen las permutaciones sin repetición de r elementos tomados de un conjunto de n elementos distintos, las permutaciones con repetición cuando cada posición permite volver a elegir cualquiera de los n elementos, y las permutaciones de elementos con repeticiones internas (como letras repetidas en una palabra). <br><br>
+                Fórmulas de permutaciones: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P(n, r) = n! / (n &minus; r)!</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">PR(n, r) = n^r</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">P_(n; n&#8321;, n&#8322;, ..., n_k) = n! / (n&#8321;! &middot; n&#8322;! &middot; ... &middot; n_k!)</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: P(n, r) = permutaciones sin repetición de r elementos entre n, PR(n, r) = permutaciones con repetición de longitud r a partir de n opciones, n = total de elementos disponibles, r = tamaño del arreglo u orden seleccionado, n&#8321;, ..., n_k = frecuencias de elementos repetidos (con n&#8321; + ... + n_k = n)</code>
+            </p>
+
+            <h2 style="margin-top: 30px;">3. Combinaciones</h2>
+            <p style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">
+                En una combinación, el orden de selección no importa (por ejemplo, elegir un comité o un grupo de muestra donde todos tienen el mismo rol). Cada combinación sin repetición agrupa r elementos distintos de un total de n sin distinguir permutaciones internas del mismo subconjunto. <br><br>
+                Fórmula de combinaciones sin repetición: <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">C(n, r) = n! / [ r! &middot; (n &minus; r)! ]</code> <br>
+                <code style="color: #a3b1c6; line-height: 1.6; margin-bottom: 20px;">Donde: C(n, r) = número de combinaciones de n elementos tomados de r en r, n = total de elementos del conjunto, r = cantidad de elementos seleccionados (0 &le; r &le; n), ! = operador factorial</code>
+            </p>
+
+            <a href="../probabilidad.html" class="boton-materia" style="display: inline-block; margin-top: 20px;">← Volver al Menú de Probabilidad</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Tepeaca | Ingeniería en Sistemas Computacionales</p>
+    </footer>
+</body>
+</html>
